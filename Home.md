@@ -19,7 +19,10 @@ Configure Gopher Server
 
     * **resampleImages** - this option along with `maximumBitDepth` enables resampling the bits per pixel for images. For example, if your target machine is a black & white Mac, you might set this to true, and set `maximumBitDepth` to 1.
 
-    * **maximumBitDepth** - maximum bit-depth for re-sampled images. Only applies when `resampleImages` is set to true. Valid options are `1` (1-bit black&white), `4` (4-bit 16 colours) and `8` (8-bit 256 colours). 
+    * **maximumBitDepth** - maximum bit-depth for re-sampled images. Only applies when `resampleImages` is set to true. Valid options are:
+         - `1` (1-bit black&white)
+         - `4` (4-bit 16 colours) 
+         - `8` (8-bit 256 colours). 
 
     * **providerName** - the name of the server to provide to use. This is the main configuration option as it determines the type of server we're going to run. See the [read me](https://github.com/pgodwin/GopherServer/blob/master/README.md) for the various options. Only a single provider can be used at once. 
 
